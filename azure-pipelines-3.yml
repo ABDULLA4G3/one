@@ -26,4 +26,4 @@ steps:
 
 - task: CmdLine@2
   inputs:
-    script: 'docker build -t myimage .'
+    script: 'docker build -t myimage '
